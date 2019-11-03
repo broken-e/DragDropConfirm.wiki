@@ -45,17 +45,17 @@ Language Packs (MUI and LIP) can be downloaded at Microsoft:
 "https://support.microsoft.com/en-us/help/14236/language-packs":https://support.microsoft.com/en-us/help/14236/language-packs
 or elsewhere: "https://www.froggie.sk/":https://www.froggie.sk/
 
+<pre>
+How to install Windows language packs manually?
+These language packs are in the form of a "cab" file. You can either install them manually or from Windows Update.
+Follow the instructions below to install the language pack manually.
 
-bq. How to install Windows language packs manually?
-bq. These language packs are in the form of a "cab" file. You can either install them manually or from Windows Update.
-bq. Follow the instructions below to install the language pack manually.
+Run  lpksetup
 
-bq. Run  lpksetup
-
-bq. Click on Install Display Languages
-bq. Give the language pack path (CAB file) and click Next.
-bq. Then after a while, language pack will start installing.
-bq. It will take a few time to complete the installation.
-
-bq. Click on "Start" menu then select "Control Panel"
-bq. Under "Clock, Language, and Region" select "Install or uninstall display languages"
+Click on Install Display Languages
+Give the language pack path (CAB file) and click Next.
+Then after a while, language pack will start installing.
+It will take a few time to complete the installation.
+-------------------
+Click on "Start" menu then select "Control Panel"
+Under "Clock, Language, and Region" select "Install or uninstall display languages"</pre>
